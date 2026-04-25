@@ -7,12 +7,12 @@ const Footer = () => {
       <div className={css.content}>
         <p>© {new Date().getFullYear()} NoteHub. All rights reserved.</p>
         <div className={css.wrap}>
-          <p>Developer: Bogdan Salii</p>
+          <p>Developer: Kryvoruchko Yevhen</p>
           <p>
             Contact us:
-            <Link href="mailto:bogdan28162@gmail.com">
+            <Link href="mailto:y.kryvoruchko18@gmail.com">
               {' '}
-              bogdan28162@gmail.com
+              y.kryvoruchko18@gmail.com
             </Link>
           </p>
         </div>
